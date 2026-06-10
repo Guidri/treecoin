@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TreeCoin (TREE) — Il token che pianta alberi e pulisce il mare</title>
+<meta name="description" content="TreeCoin: per ogni mille euro di cripto acquistata piantiamo un albero e rimuoviamo 100 kg di plastica dal mare. Guadagni tu e guadagna il pianeta.">
+<style>
+  :root{--bg:#0a120d;--bg2:#0e1a12;--panel:#122118;--border:#22382b;--txt:#e9f4ec;
+        --muted:#8fa899;--green:#22c55e;--lime:#84cc16;--gold:#f5b945}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  header{padding:60px 0 40px;text-align:center}
+  .logo{font-size:64px}
+  h1{font-size:42px;font-weight:800;letter-spacing:-1px;margin:10px 0 4px}
+  h1 .tree{color:var(--green)}
+  .tagline{color:var(--muted);font-size:17px}
+  .motto{background:linear-gradient(120deg,#0f2a1c,#14361f 55%,#1c4a28);border:1px solid #2e9e5b;
+         border-radius:18px;padding:28px;margin:36px 0;font-size:19px;text-align:center}
+  .motto b{color:var(--green)}
+  .counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:36px 0}
+  .counter{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center}
+  .counter .n{font-size:36px;font-weight:800;color:var(--green)}
+  .counter .l{color:var(--muted);font-size:13px;margin-top:4px}
+  section{margin:44px 0}
+  h2{font-size:22px;margin-bottom:12px;color:var(--lime)}
+  p{margin-bottom:12px}
+  .muted{color:var(--muted)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:14px}
+  .steps{counter-reset:s}
+  .step{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px}
+  .step::before{counter-increment:s;content:counter(s);width:32px;height:32px;border-radius:50%;
+    background:var(--green);color:#06210f;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .chainlink{font-family:monospace;font-size:13px;background:var(--bg2);border:1px solid var(--border);
+    border-radius:8px;padding:10px 14px;word-break:break-all;display:block;margin-top:8px;color:var(--lime);text-decoration:none}
+  footer{border-top:1px solid var(--border);margin-top:60px;padding:28px 0;font-size:12.5px;color:var(--muted);text-align:center}
+  .pill{display:inline-block;background:var(--bg2);border:1px solid var(--border);border-radius:20px;
+        padding:5px 14px;font-size:12.5px;color:var(--muted);margin:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">🌱</div>
+    <h1><span class="tree">Tree</span>Coin</h1>
+    <div class="tagline">Il token che pianta alberi e pulisce il mare — trasparente, on-chain, verificabile</div>
+  </header>
+
+  <div class="motto">
+    Chi dice che l'intelligenza artificiale e le criptovalute debbano essere nocive per l'ambiente?<br>
+    Noi di TreeCoin ci proponiamo di <b>piantare un albero</b> e <b>rimuovere 100 kg di plastica dal mare</b>
+    per ogni mille euro di cripto acquistata.<br>
+    In pratica <b>guadagni tu e guadagna il pianeta</b>.
+  </div>
+
+  <div class="counters">
+    <div class="counter"><div class="n" id="cTrees">—</div><div class="l">🌳 alberi piantati</div></div>
+    <div class="counter"><div class="n" id="cPlastic">—</div><div class="l">🌊 kg di plastica rimossi</div></div>
+    <div class="counter"><div class="n" id="cActions">—</div><div class="l">📜 azioni green certificate</div></div>
+  </div>
+
+  <section>
+    <h2>Cos'è TreeCoin</h2>
+    <p>TREE è un token ERC-20 sulla blockchain Polygon. Non è una moneta elettronica, non promette rendimenti e non ha un prezzo garantito: è un <b>token di sostegno</b> al progetto green. Chi lo riceve entra nella community e avrà benefici sulla futura piattaforma CoinTree (accesso anticipato, sconti sulle commissioni, badge).</p>
+  </section>
+
+  <section>
+    <h2>Come funziona la promessa green</h2>
+    <div class="steps">
+      <div class="step"><div>Ogni 1.000 € raccolti dal progetto finanziano <b>1 albero piantato</b> e <b>100 kg di plastica rimossi dal mare</b> tramite partner certificati.</div></div>
+      <div class="step"><div>Ogni azione viene <b>registrata sulla blockchain</b> con il link alla ricevuta del partner: i contatori qui sopra arrivano direttamente dal contratto, nessuno può modificarli.</div></div>
+      <div class="step"><div>Chiunque può verificare tutto da solo sull'explorer, senza fidarsi di noi.</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Verifica on-chain</h2>
+    <p class="muted">Indirizzo del contratto TreeCoin su Polygon:</p>
+    <a class="chainlink" id="scanLink" href="https://polygonscan.com/address/0xd406E9eFc2A3A81060F923091AAE9a87E90CF94b" target="_blank" rel="noopener">0xd406E9eFc2A3A81060F923091AAE9a87E90CF94b</a>
+  </section>
+
+  <section>
+    <h2>Come ottenere TREE</h2>
+    <p>In questa prima fase TreeCoin <b>non è in vendita al pubblico</b>: viene distribuito gratuitamente alla community e ai sostenitori del progetto. Vuoi entrare? Scrivici e ti aggiungiamo alla lista dell'airdrop.</p>
+    <span class="pill">🎁 Distribuzione gratuita</span>
+    <span class="pill">👥 Community ristretta</span>
+    <span class="pill">🔍 Contatori pubblici on-chain</span>
+  </section>
+
+  <footer>
+    TreeCoin è un token di sostegno a un progetto ambientale. Non è uno strumento finanziario, non è moneta elettronica,
+    non garantisce alcun rendimento né rimborso. Il valore di mercato, se presente, può variare ed essere azzerato.
+    Questa pagina non costituisce offerta al pubblico di prodotti finanziari né consulenza all'investimento.
+    <br><br>🌱 CoinTree · TreeCoin — guadagni tu e guadagna il pianeta
+  </footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+<script>
+const CONTRACT_ADDRESS = "0xd406E9eFc2A3A81060F923091AAE9a87E90CF94b"; // TreeCoin su Polygon
+const RPC_URL = "https://polygon-rpc.com";
+const ABI = ["function greenStats() view returns (uint256,uint256,uint256)"];
+
+const fmt = n => Number(n).toLocaleString('it-IT');
+async function loadStats(){
+  try{
+    const provider = new ethers.JsonRpcProvider(RPC_URL);
+    const c = new ethers.Contract(CONTRACT_ADDRESS, ABI, provider);
+    const [trees, plastic, actions] = await c.greenStats();
+    document.getElementById('cTrees').textContent = fmt(trees);
+    document.getElementById('cPlastic').textContent = fmt(plastic);
+    document.getElementById('cActions').textContent = fmt(actions);
+  }catch(e){
+    document.getElementById('cTrees').textContent = '0';
+    document.getElementById('cPlastic').textContent = '0';
+    document.getElementById('cActions').textContent = '0';
+  }
+}
+loadStats();
+</script>
+</body>
+</html>
